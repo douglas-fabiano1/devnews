@@ -11,10 +11,11 @@ async function waitForAllServices() {
 
     async function fetchStatusPage() {
       const response = await fetch("http://localhost:3000/api/v1/status");
-      
-      if (response.status !== 200) { // diz se o enpoint está saudável ou não
+
+      if (response.status !== 200) {
+        // diz se o enpoint está saudável ou não
         throw Error();
-      } 
+      }
     }
   }
 }
